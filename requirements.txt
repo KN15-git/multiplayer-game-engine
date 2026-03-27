@@ -1,0 +1,26 @@
+# =============================================================================
+# requirements.txt
+# Place this file at:  multiplayer-game-engine/requirements.txt
+#
+# Python dependencies for the Multiplayer Game Networking Engine.
+#
+# CORE (zero external dependencies):
+#   The entire networking engine uses Python standard library only:
+#   socket, ssl, threading, struct, json, zlib, time, uuid
+#   This demonstrates intentional low-level socket programming.
+#
+# OPTIONAL (for performance analysis graphs):
+#   matplotlib — generates RTT/jitter plots for the performance report
+#
+# OPTIONAL (for Python-based cert generation without openssl binary):
+#   cryptography — generates self-signed SSL certificates in pure Python
+#
+# Install:
+#   pip install -r requirements.txt
+# =============================================================================
+
+# Optional: performance analysis graphs
+matplotlib>=3.7.0
+
+# Optional: Python-based SSL cert generation (alternative to openssl binary)
+cryptography>=41.0.0

@@ -1,0 +1,18 @@
+{
+  "summary": {
+    "samples": 3,
+    "avg_rtt_ms": 66.0,
+    "min_rtt_ms": 15.0,
+    "max_rtt_ms": 131.0,
+    "jitter_ms": 58.0,
+    "state_updates_s": 11.4,
+    "packet_loss_pct": 0.0,
+    "corrections": 1,
+    "uptime_s": 3.0
+  },
+  "rtts": [
+    131.0,
+    52.0,
+    15.0
+  ]
+}

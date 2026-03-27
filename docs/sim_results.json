@@ -1,0 +1,53 @@
+{
+  "config": {
+    "num_clients": 3,
+    "duration": 10.0,
+    "loss_rate": 0.1,
+    "delay_ms": 50.0,
+    "jitter_ms": 15.0
+  },
+  "aggregate": {
+    "avg_rtt_ms": 50.3,
+    "avg_jitter_ms": 9.09,
+    "avg_loss_pct": 10.12,
+    "total_corrections": 328
+  },
+  "per_client": [
+    {
+      "samples": 9,
+      "avg_rtt_ms": 51.89,
+      "min_rtt_ms": 38.0,
+      "max_rtt_ms": 65.0,
+      "jitter_ms": 12.38,
+      "state_updates_s": 17.6,
+      "packet_loss_pct": 9.09,
+      "corrections": 114,
+      "uptime_s": 10.2,
+      "client_id": "sim_a824"
+    },
+    {
+      "samples": 9,
+      "avg_rtt_ms": 52.56,
+      "min_rtt_ms": 44.0,
+      "max_rtt_ms": 61.0,
+      "jitter_ms": 6.38,
+      "state_updates_s": 16.8,
+      "packet_loss_pct": 12.12,
+      "corrections": 112,
+      "uptime_s": 10.3,
+      "client_id": "sim_452b"
+    },
+    {
+      "samples": 11,
+      "avg_rtt_ms": 46.45,
+      "min_rtt_ms": 36.0,
+      "max_rtt_ms": 55.0,
+      "jitter_ms": 8.5,
+      "state_updates_s": 17.8,
+      "packet_loss_pct": 9.14,
+      "corrections": 102,
+      "uptime_s": 10.5,
+      "client_id": "sim_eea8"
+    }
+  ]
+}
